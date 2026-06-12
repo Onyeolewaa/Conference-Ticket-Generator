@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Conference ticket generator </title>
+  <style>
+    body{font-family:sans-serif;background:#0a0a1f;color:#fff;text-align:center;padding:40px 20px}
+    .container{max-width:420px;margin:auto}
+    h1{font-size:1.7rem;margin:0 0 8px}
+    p{color:#aaa;margin-bottom:30px}
+
+    form{background:#16162b;padding:30px;border-radius:16px}
+    input,button{width:100%;padding:14px;margin:10px 0;border:none;border-radius:8px;font-size:1rem}
+    input{background:#25253a;color:#fff}
+    button{background:#ff5e5e;color:#fff;font-weight:bold;cursor:pointer}
+
+    .upload-area {
+      border: 2px dashed #555;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      background: #1f1f35;
+    }
+    .upload-area:hover { border-color: #ff5e5e; }
+
+    .ticket{display:none;background:linear-gradient(135deg,#1e1e3f,#2a2a5a);padding:30px;border-radius:16px;margin-top:30px;border:2px solid #ff5e5e}
+    .avatar{width:80px;height:80px;border-radius:50%;background:#333;margin:15px auto;border:3px solid #ff5e5e}
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Your Journey to Coding Conf 2025 Starts Here!</h1>
+    <p>Secure your spot at next year's biggest coding conference.</p>
+
+    <form id="ticketForm">
+      <div class="upload-area" id="uploadArea">
+        <strong>Upload Avatar</strong><br><br>
+        Drag and drop or click to upload<br>
+        <small>Upload your photo (JPG or PNG, max size: 500KB)</small>
+        <input type="file" id="avatar" accept="image/jpeg, image/png" hidden>
+      </div>
+
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="example@email.com" required>
+      <input type="text" id="github" placeholder="@yourusername" required>
+
+      <button type="submit">Generate My Ticket</button>
+    </form>
+
+    <div id="ticket" class="ticket">
+      <h2>Congrats, <span id="ticketName"></span>!</h2>
+      <p>Your ticket is ready.</p>
+      <p>We've emailed it to <strong><span id="ticketEmail"></span></strong></p>
+      <a href="index.html">Generate Another Ticket</a>
+      
+      <div class="avatar"></div>
+      <strong>Coding Conf</strong><br>
+      Jan 31, 2025 / Austin, TX
+      
+      <p style="margin-top:20px;color:#ccc">GitHub: <span id="ticketGitHub"></span></p>
+      
+
+    </div>
+  </div>
+    <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Izuchukwu Ekweolu</a>.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

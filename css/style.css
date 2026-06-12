@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inconsolata', monospace;
+  background: hsl(248, 70%, 10%);
+  color: hsl(0, 0%, 100%);
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Typography */
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+label {
+  font-size: 20px;
+  font-weight: 500;
+  display: block;
+  margin-bottom: 8px;
+  color: hsl(252, 6%, 83%);
+}
+
+input, button {
+  font-family: 'Inconsolata', monospace;
+  font-size: 1.1rem;
+}
+
+/* Colors */
+.neutral-300 { color: hsl(252, 6%, 83%); }
+.neutral-500 { color: hsl(245, 15%, 58%); }
+.orange-500  { color: hsl(7, 88%, 67%); }
+.orange-700  { background: hsl(7, 71%, 60%); }
+
+/* Form Elements */
+input {
+  width: 100%;
+  padding: 16px;
+  background: hsl(245, 19%, 35%);
+  border: 1px solid hsl(245, 15%, 58%);
+  border-radius: 8px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 18px;
+  background: hsl(7, 88%, 67%);
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  
+}
+
+button:hover {
+  background: hsl(7, 71%, 60%);
+}
+
+/* Upload Area */
+.upload-area {
+  border: 2px dashed hsl(245, 15%, 58%);
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.upload-area:hover {
+  border-color: hsl(7, 88%, 67%);
+}
